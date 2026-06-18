@@ -1,5 +1,3 @@
-# Mustafa Shehata
-
 ## About Me
 
 I am a **Software Engineer** with a focus on **backend development**, primarily using **Node.js and NestJS**.
